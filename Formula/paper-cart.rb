@@ -3,8 +3,8 @@
 class PaperCart < Formula
   desc "Follow journals you choose and keep the papers you mean to read"
   homepage "https://github.com/sunwookwak-polisci/Paper-Cart"
-  url "https://github.com/sunwookwak-polisci/Paper-Cart/releases/download/v0.1.10/paper_cart-0.1.10-py3-none-any.whl", using: :nounzip
-  sha256 "7887ee783e964ba5e14503bafd51b08832c84be568f4a5a44c53c7ef6029a2e4"
+  url "https://github.com/sunwookwak-polisci/Paper-Cart/releases/download/v0.1.11/paper_cart-0.1.11-py3-none-any.whl", using: :nounzip
+  sha256 "4e28789ae18e23001a36b2b91069327be84884844ecde686e3fe5b5401844ae7"
   license "MIT"
 
   depends_on "uv" => :build
